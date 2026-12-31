@@ -20,7 +20,7 @@
 <br>
 
 > **Project Status:** Work going on    
-> **CAD Platform:** EasyEDA
+> **CAD Platform:** EasyEDA 
 > **Development Pipeline:** [Hack Club Coral](https://coral.hackclub.com/projects/849)  
 > **Design Time Investment:** Work going on
 
